@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="300" viewBox="0 0 680 300" role="img" style="color:#1a1a1a;--t:#888;--s:#555;--p:#1a1a1a;--text-primary:#1a1a1a;--text-secondary:#555;--border:#ddd;--border-strong:#bbb;--surface-1:#f7f7f5;--surface-2:#fff"><style>text{font-family:"Yu Gothic UI","Meiryo",sans-serif;fill:#1a1a1a}.t{font-size:14px}.th{font-size:14px;font-weight:600}.ts{font-size:12px;fill:#555}.box{fill:#f7f7f5;stroke:#bbb}.arr{stroke:#666;stroke-width:1.5;fill:none}.leader{stroke:#888;stroke-width:.5;stroke-dasharray:3 3;fill:none}.c-purple>rect,.c-purple>circle,.c-purple>ellipse,rect.c-purple,circle.c-purple,ellipse.c-purple{fill:#EEEDFE;stroke:#534AB7}.c-purple>.t,.c-purple>.th{fill:#3C3489}.c-purple>.ts{fill:#534AB7}.c-teal>rect,.c-teal>circle,.c-teal>ellipse,rect.c-teal,circle.c-teal,ellipse.c-teal{fill:#E1F5EE;stroke:#0F6E56}.c-teal>.t,.c-teal>.th{fill:#085041}.c-teal>.ts{fill:#0F6E56}.c-coral>rect,.c-coral>circle,.c-coral>ellipse,rect.c-coral,circle.c-coral,ellipse.c-coral{fill:#FAECE7;stroke:#993C1D}.c-coral>.t,.c-coral>.th{fill:#712B13}.c-coral>.ts{fill:#993C1D}.c-gray>rect,.c-gray>circle,.c-gray>ellipse,rect.c-gray,circle.c-gray,ellipse.c-gray{fill:#EFEFEF;stroke:#5E5E5E}.c-gray>.t,.c-gray>.th{fill:#444444}.c-gray>.ts{fill:#5E5E5E}.c-blue>rect,.c-blue>circle,.c-blue>ellipse,rect.c-blue,circle.c-blue,ellipse.c-blue{fill:#E6F1FB;stroke:#185FA5}.c-blue>.t,.c-blue>.th{fill:#0C447C}.c-blue>.ts{fill:#185FA5}.c-green>rect,.c-green>circle,.c-green>ellipse,rect.c-green,circle.c-green,ellipse.c-green{fill:#EAF3DE;stroke:#3B6D11}.c-green>.t,.c-green>.th{fill:#27500A}.c-green>.ts{fill:#3B6D11}.c-amber>rect,.c-amber>circle,.c-amber>ellipse,rect.c-amber,circle.c-amber,ellipse.c-amber{fill:#FAEEDA;stroke:#854F0B}.c-amber>.t,.c-amber>.th{fill:#633806}.c-amber>.ts{fill:#854F0B}.c-red>rect,.c-red>circle,.c-red>ellipse,rect.c-red,circle.c-red,ellipse.c-red{fill:#FCEBEB;stroke:#A32D2D}.c-red>.t,.c-red>.th{fill:#791F1F}.c-red>.ts{fill:#A32D2D}</style><defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5"/></marker></defs><rect width="680" height="300" fill="#fff"/><title>テスターを当てる場所 基板ではなく電池</title><desc>左はさっき測った場所で、XIAOから出ている赤と黒の線。右が測る場所で、袋に入った電池から出ている線の先の白いプラグ。赤い線の側にテスターの赤、黒い線の側に黒を当てる。</desc>
+<text class="th" x="170" y="24" text-anchor="middle" dominant-baseline="central">ここは測らない（電池ではない）</text>
+<text class="th" x="510" y="24" text-anchor="middle" dominant-baseline="central">測る所（電池のプラグ）</text>
+<line x1="340" y1="44" x2="340" y2="260" stroke="var(--border-strong)" stroke-width="1"/>
+<rect x="40" y="76" width="96" height="84" rx="8" fill="#0F6E56" stroke="#04342C" stroke-width="1"/>
+<text class="th" x="88" y="108" text-anchor="middle" dominant-baseline="central" style="fill:#fff">XIAO</text>
+<text class="th" x="88" y="130" text-anchor="middle" dominant-baseline="central" style="fill:#fff">＋BFF</text>
+<path d="M136 100 L250 100" fill="none" stroke="#E24B4A" stroke-width="5"/>
+<path d="M136 136 L250 136" fill="none" stroke="#5E5E5E" stroke-width="5"/>
+<g stroke="#A32D2D" stroke-width="6" stroke-linecap="round"><line x1="272" y1="100" x2="304" y2="136"/><line x1="304" y1="100" x2="272" y2="136"/></g>
+<text class="t" x="170" y="200" text-anchor="middle" dominant-baseline="central">基板から出ている線</text>
+<g class="c-gray"><rect x="370" y="66" width="96" height="104" rx="8" stroke-width="0.5"/><text class="th" x="418" y="118" text-anchor="middle" dominant-baseline="central">電池</text></g>
+<path d="M466 100 L530 100" fill="none" stroke="#E24B4A" stroke-width="5"/>
+<path d="M466 136 L530 136" fill="none" stroke="#5E5E5E" stroke-width="5"/>
+<rect x="530" y="82" width="40" height="72" rx="3" fill="#F1EFE8" stroke="#878787" stroke-width="1"/>
+<rect x="558" y="94" width="12" height="12" fill="#EF9F27" stroke="#633806" stroke-width="0.5"/><rect x="558" y="130" width="12" height="12" fill="#EF9F27" stroke="#633806" stroke-width="0.5"/>
+<path d="M574 100 L632 100 L632 246 L580 246" fill="none" stroke="#E24B4A" stroke-width="3"/>
+<path d="M574 136 L606 136 L606 220 L580 220" fill="none" stroke="#5E5E5E" stroke-width="3"/>
+<g class="c-teal"><rect x="420" y="196" width="160" height="74" rx="8" stroke-width="0.5"/>
+<text class="th" x="500" y="222" text-anchor="middle" dominant-baseline="central">＋3.6～4.2V</text>
+<text class="ts" x="500" y="246" text-anchor="middle" dominant-baseline="central">直流V（DCV）の20V</text></g>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="510" viewBox="0 0 680 510" role="img" style="color:#1a1a1a;--t:#888;--s:#555;--p:#1a1a1a;--text-primary:#1a1a1a;--text-secondary:#555;--border:#ddd;--border-strong:#bbb;--surface-1:#f7f7f5;--surface-2:#fff"><style>text{font-family:"Yu Gothic UI","Meiryo",sans-serif;fill:#1a1a1a}.t{font-size:14px}.th{font-size:14px;font-weight:600}.ts{font-size:12px;fill:#555}.box{fill:#f7f7f5;stroke:#bbb}.arr{stroke:#666;stroke-width:1.5;fill:none}.leader{stroke:#888;stroke-width:.5;stroke-dasharray:3 3;fill:none}.c-purple>rect,.c-purple>circle,.c-purple>ellipse,rect.c-purple,circle.c-purple,ellipse.c-purple{fill:#EEEDFE;stroke:#534AB7}.c-purple>.t,.c-purple>.th{fill:#3C3489}.c-purple>.ts{fill:#534AB7}.c-teal>rect,.c-teal>circle,.c-teal>ellipse,rect.c-teal,circle.c-teal,ellipse.c-teal{fill:#E1F5EE;stroke:#0F6E56}.c-teal>.t,.c-teal>.th{fill:#085041}.c-teal>.ts{fill:#0F6E56}.c-coral>rect,.c-coral>circle,.c-coral>ellipse,rect.c-coral,circle.c-coral,ellipse.c-coral{fill:#FAECE7;stroke:#993C1D}.c-coral>.t,.c-coral>.th{fill:#712B13}.c-coral>.ts{fill:#993C1D}.c-gray>rect,.c-gray>circle,.c-gray>ellipse,rect.c-gray,circle.c-gray,ellipse.c-gray{fill:#EFEFEF;stroke:#5E5E5E}.c-gray>.t,.c-gray>.th{fill:#444444}.c-gray>.ts{fill:#5E5E5E}.c-blue>rect,.c-blue>circle,.c-blue>ellipse,rect.c-blue,circle.c-blue,ellipse.c-blue{fill:#E6F1FB;stroke:#185FA5}.c-blue>.t,.c-blue>.th{fill:#0C447C}.c-blue>.ts{fill:#185FA5}.c-green>rect,.c-green>circle,.c-green>ellipse,rect.c-green,circle.c-green,ellipse.c-green{fill:#EAF3DE;stroke:#3B6D11}.c-green>.t,.c-green>.th{fill:#27500A}.c-green>.ts{fill:#3B6D11}.c-amber>rect,.c-amber>circle,.c-amber>ellipse,rect.c-amber,circle.c-amber,ellipse.c-amber{fill:#FAEEDA;stroke:#854F0B}.c-amber>.t,.c-amber>.th{fill:#633806}.c-amber>.ts{fill:#854F0B}.c-red>rect,.c-red>circle,.c-red>ellipse,rect.c-red,circle.c-red,ellipse.c-red{fill:#FCEBEB;stroke:#A32D2D}.c-red>.t,.c-red>.th{fill:#791F1F}.c-red>.ts{fill:#A32D2D}</style><defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5"/></marker></defs><rect width="680" height="510" fill="#fff"/><title>XIAOとBFFを重ねたときの穴の対応</title><desc>BFFの部品面を手前、microUSBを下にした図。奥のXIAOのUSB-Cは上に出る。外側がXIAO裏面の表示、内側がBFFの表示。左上の5Vだけピンを付けず、残り13か所に付ける。</desc>
+<rect x="276" y="34" width="128" height="36" rx="4" fill="none" stroke="var(--t)" stroke-width="1" stroke-dasharray="4 3"/>
+<text class="ts" x="340" y="52" text-anchor="middle" dominant-baseline="central">USB-C（奥のXIAO）</text>
+<text class="ts" x="222" y="60" text-anchor="end" dominant-baseline="central">XIAOの表示</text>
+<text class="ts" x="458" y="60" dominant-baseline="central">XIAOの表示</text>
+<rect class="c-gray" x="230" y="72" width="220" height="290" rx="18" stroke-width="0.5"/>
+<g fill="#EF9F27" stroke="#633806" stroke-width="1">
+<circle cx="250" cy="138" r="9"/><circle cx="250" cy="176" r="9"/><circle cx="250" cy="214" r="9"/><circle cx="250" cy="252" r="9"/><circle cx="250" cy="290" r="9"/><circle cx="250" cy="328" r="9"/>
+<circle cx="430" cy="100" r="9"/><circle cx="430" cy="138" r="9"/><circle cx="430" cy="176" r="9"/><circle cx="430" cy="214" r="9"/><circle cx="430" cy="252" r="9"/><circle cx="430" cy="290" r="9"/><circle cx="430" cy="328" r="9"/>
+</g>
+<circle cx="250" cy="100" r="9" fill="none" stroke="#E24B4A" stroke-width="2.5" stroke-dasharray="4 3"/>
+<g fill="none" stroke="#878787" stroke-width="1.5">
+<circle cx="376" cy="100" r="7"/><circle cx="376" cy="138" r="7"/><circle cx="376" cy="176" r="7"/>
+<path d="M371 95 L381 105 M381 95 L371 105 M371 133 L381 143 M381 133 L371 143 M371 171 L381 181 M381 171 L371 181"/>
+</g>
+<g class="c-gray">
+<text class="th" x="268" y="100" dominant-baseline="central">5V</text>
+<text class="th" x="268" y="138" dominant-baseline="central">G</text>
+<text class="th" x="268" y="176" dominant-baseline="central">3V</text>
+<text class="th" x="268" y="214" dominant-baseline="central">MO</text>
+<text class="th" x="268" y="252" dominant-baseline="central">MI</text>
+<text class="th" x="268" y="290" dominant-baseline="central">SCK</text>
+<text class="ts" x="268" y="328" dominant-baseline="central">無印</text>
+<text class="th" x="414" y="100" text-anchor="end" dominant-baseline="central">A0</text>
+<text class="th" x="414" y="138" text-anchor="end" dominant-baseline="central">1</text>
+<text class="th" x="414" y="176" text-anchor="end" dominant-baseline="central">2</text>
+<text class="th" x="414" y="214" text-anchor="end" dominant-baseline="central">3</text>
+<text class="ts" x="414" y="252" text-anchor="end" dominant-baseline="central">無印</text>
+<text class="th" x="414" y="290" text-anchor="end" dominant-baseline="central">SCL</text>
+<text class="th" x="414" y="328" text-anchor="end" dominant-baseline="central">TX</text>
+<text class="th" x="340" y="222" text-anchor="middle" dominant-baseline="central">BFF</text>
+<text class="ts" x="340" y="242" text-anchor="middle" dominant-baseline="central">部品面が手前</text>
+</g>
+<rect class="c-gray" x="310" y="330" width="60" height="48" rx="4" stroke-width="1"/>
+<text class="ts" x="340" y="394" text-anchor="middle" dominant-baseline="central">microUSB</text>
+<text class="th" x="56" y="100" dominant-baseline="central">ここだけ空ける</text>
+<g text-anchor="end">
+<text class="t" x="222" y="100" dominant-baseline="central">VUSB</text>
+<text class="t" x="222" y="138" dominant-baseline="central">GND</text>
+<text class="t" x="222" y="176" dominant-baseline="central">3V3</text>
+<text class="t" x="222" y="214" dominant-baseline="central">10</text>
+<text class="t" x="222" y="252" dominant-baseline="central">9</text>
+<text class="t" x="222" y="290" dominant-baseline="central">8</text>
+<text class="t" x="222" y="328" dominant-baseline="central">7</text>
+</g>
+<text class="t" x="458" y="100" dominant-baseline="central">0</text>
+<text class="t" x="458" y="138" dominant-baseline="central">1</text>
+<text class="t" x="458" y="176" dominant-baseline="central">2</text>
+<text class="t" x="458" y="214" dominant-baseline="central">3</text>
+<text class="t" x="458" y="252" dominant-baseline="central">4</text>
+<text class="t" x="458" y="290" dominant-baseline="central">5</text>
+<text class="t" x="458" y="328" dominant-baseline="central">6</text>
+<circle cx="66" cy="446" r="9" fill="#EF9F27" stroke="#633806" stroke-width="1"/>
+<text class="ts" x="84" y="446" dominant-baseline="central">ピンを付ける（13か所）</text>
+<circle cx="266" cy="446" r="9" fill="none" stroke="#E24B4A" stroke-width="2.5" stroke-dasharray="4 3"/>
+<text class="ts" x="284" y="446" dominant-baseline="central">ピンを付けない（5V）</text>
+<g fill="none" stroke="#878787" stroke-width="1.5"><circle cx="466" cy="446" r="7"/><path d="M461 441 L471 451 M471 441 L461 451"/></g>
+<text class="ts" x="484" y="446" dominant-baseline="central">内側の3つの穴は使わない</text>
+</svg>
